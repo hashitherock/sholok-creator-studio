@@ -81,7 +81,7 @@ function ServicesPage() {
         </div>
         <div className="flex gap-1 overflow-x-auto pb-1 md:pb-0">
           {categories.map((c) => (
-            <button
+            <Button variant="ghost"
               key={c}
               onClick={() => setCategory(c)}
               className={cn(
@@ -92,7 +92,7 @@ function ServicesPage() {
               )}
             >
               {c}
-            </button>
+            </Button>
           ))}
         </div>
         <label className="flex cursor-pointer items-center gap-2 whitespace-nowrap px-2 text-sm text-muted-foreground">

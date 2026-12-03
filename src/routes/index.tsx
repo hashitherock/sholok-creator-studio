@@ -73,10 +73,7 @@ function Overview() {
   return (
     <div className="space-y-8">
       {/* Welcome */}
-      <section className="surface rise-in relative overflow-hidden bg-gradient-brand-soft p-6 sm:p-8">
-        <div className="bg-grid-faint pointer-events-none absolute inset-0 [mask-image:linear-gradient(to_left,black,transparent_70%)]" />
-        <div className="pointer-events-none absolute -right-16 -top-24 size-72 rounded-full bg-primary/10 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 right-40 size-56 rounded-full bg-ember/10 blur-3xl" />
+      <section className="rise-in relative overflow-hidden border-b pb-8 pt-2">
         <div className="relative flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-xl space-y-3">
             <div className="flex flex-wrap items-center gap-2">
@@ -134,7 +131,7 @@ function Overview() {
         <div className="surface rise-in p-5 lg:col-span-2 sm:p-6">
           <SectionHeader
             title="Workspace activity"
-            description="Admin Panel sessions and published content, last 14 days"
+            description="Admin Panel sessions and published content, sample 14-day period"
           />
           <ChartContainer config={chartConfig} className="mt-6 aspect-auto h-64 w-full">
             <AreaChart data={workspaceTrend} margin={{ left: -18, right: 8, top: 4 }}>
@@ -152,8 +149,8 @@ function Overview() {
               <XAxis dataKey="day" tickLine={false} axisLine={false} tickMargin={10} minTickGap={24} />
               <YAxis tickLine={false} axisLine={false} tickMargin={6} width={40} />
               <ChartTooltip cursor={false} content={<ChartTooltipContent indicator="dot" />} />
-              <Area dataKey="sessions" type="monotone" stroke="var(--color-sessions)" strokeWidth={2} fill="url(#fill-sessions)" />
-              <Area dataKey="published" type="monotone" stroke="var(--color-published)" strokeWidth={2} fill="url(#fill-published)" />
+              <Area dataKey="sessions" type="monotone" stroke="var(--color-sessions)" strokeWidth={2} fill="url(#fill-sessions)" isAnimationActive={false} />
+              <Area dataKey="published" type="monotone" stroke="var(--color-published)" strokeWidth={2} fill="url(#fill-published)" isAnimationActive={false} />
             </AreaChart>
           </ChartContainer>
           <div className="mt-4 flex flex-wrap gap-4 text-xs text-muted-foreground">
@@ -167,7 +164,7 @@ function Overview() {
         </div>
 
         <div className="surface rise-in flex flex-col p-5 sm:p-6">
-          <SectionHeader title="Service health" description="Live status across Sholok" />
+          <SectionHeader title="Service health" description="Sample status across Sholok" />
           <ul className="mt-4 flex-1 divide-y">
             {services.slice(0, 6).map((s) => (
               <li key={s.id}>

@@ -64,7 +64,8 @@ export const Route = createFileRoute("/services/$serviceId")({
 
 function ServiceDetail() {
   const { serviceId } = Route.useLoaderData();
-  const service = getService(serviceId)!;
+  const service = getService(serviceId);
+  if (!service) return null;
   const locked = service.access === "none";
   const team = initialMembers.filter((m) => m.services.includes(service.id));
   const events = activity.filter((a) => a.serviceId === service.id);

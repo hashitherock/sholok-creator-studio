@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useContext, useMemo, useState, type ReactNode } from "react";
 
 /** Demo-only workspace session. There is no real authentication in this app. */
 export type WorkspaceRole = "admin" | "creator";
@@ -24,7 +24,6 @@ interface WorkspaceValue {
 }
 
 const WorkspaceContext = createContext<WorkspaceValue | null>(null);
-const ROLE_KEY = "sholok-studio:role";
 
 const defaultUser: DemoUser = {
   name: "Nusrat Jahan",
@@ -49,19 +48,12 @@ export function WorkspaceProvider({ children }: { children: ReactNode }) {
   const [role, setRoleState] = useState<WorkspaceRole>("admin");
   const [user, setUser] = useState<DemoUser>(defaultUser);
 
-  // Read the saved demo role after hydration so server and client render the same markup first.
-  useEffect(() => {
-    const saved = window.localStorage.getItem(ROLE_KEY);
-    if (saved === "admin" || saved === "creator") setRoleState(saved);
-  }, []);
-
   const value = useMemo<WorkspaceValue>(
     () => ({
       user,
       role,
       setRole: (next) => {
         setRoleState(next);
-        window.localStorage.setItem(ROLE_KEY, next);
       },
       updateUser: (patch) =>
         setUser((u) => {

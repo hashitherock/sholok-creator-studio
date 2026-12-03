@@ -317,7 +317,7 @@ export interface Announcement {
 }
 
 export const announcements: Announcement[] = [
-  { id: "n1", title: "Single sign-on for every Admin Panel", body: "Open any service panel straight from the studio without signing in again.", tag: "New", date: "Nov 16" },
+  { id: "n1", title: "The studio workspace is here", body: "The Sholok team is previewing a central directory of services and creator activity.", tag: "New", date: "Nov 16" },
   { id: "n2", title: "Editorial style guide v3", body: "Updated Bangla and English style rules for headlines and captions.", tag: "Guide", date: "Nov 12" },
   { id: "n3", title: "Sholok Jobs maintenance window", body: "Friday 02:00–04:00 BST. The Jobs Admin Panel will be read-only.", tag: "Notice", date: "Nov 11" },
 ];

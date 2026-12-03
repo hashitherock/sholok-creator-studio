@@ -33,7 +33,7 @@ function RoleSwitch() {
       className="hidden items-center rounded-lg border bg-muted/60 p-0.5 lg:flex"
     >
       {options.map((o) => (
-        <button
+        <Button variant="ghost" size="sm"
           key={o.value}
           role="radio"
           aria-checked={role === o.value}
@@ -49,7 +49,7 @@ function RoleSwitch() {
           )}
         >
           {o.label}
-        </button>
+        </Button>
       ))}
     </div>
   );
@@ -71,13 +71,13 @@ function Notifications() {
       <PopoverContent align="end" className="w-80 p-0">
         <div className="flex items-center justify-between border-b px-4 py-3">
           <p className="text-sm font-semibold">Notifications</p>
-          <button
+          <Button variant="link" size="sm"
             className="cursor-pointer text-xs font-medium text-primary hover:underline disabled:cursor-default disabled:text-muted-foreground disabled:no-underline"
             disabled={unread === 0}
             onClick={() => setItems((all) => all.map((n) => ({ ...n, unread: false })))}
           >
             Mark all read
-          </button>
+          </Button>
         </div>
         <ul className="max-h-80 overflow-auto py-1">
           {items.map((n) => (
@@ -114,7 +114,7 @@ function UserMenu() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <button
+        <Button variant="ghost"
           className="flex cursor-pointer items-center gap-2 rounded-full p-0.5 pr-0.5 transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:pr-3"
           aria-label="Account menu"
         >
@@ -122,7 +122,7 @@ function UserMenu() {
             {user.initials}
           </span>
           <span className="hidden text-sm font-medium sm:inline">{user.firstName}</span>
-        </button>
+        </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-64">
         <DropdownMenuLabel className="font-normal">
@@ -174,7 +174,7 @@ export function Topbar({ onOpenSearch }: { onOpenSearch: () => void }) {
     <header className="sticky top-0 z-30 flex h-16 items-center gap-2 border-b bg-background/80 px-3 backdrop-blur-md sm:gap-3 sm:px-6">
       <SidebarTrigger className="size-9 text-muted-foreground" />
       <span className="hidden h-5 w-px bg-border sm:block" />
-      <button
+      <Button variant="outline"
         onClick={onOpenSearch}
         className="group flex h-9 min-w-0 flex-1 cursor-pointer items-center gap-2 rounded-lg border bg-card px-3 text-sm text-muted-foreground shadow-xs transition-all duration-200 hover:border-border-strong hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:max-w-sm"
       >
@@ -183,7 +183,7 @@ export function Topbar({ onOpenSearch }: { onOpenSearch: () => void }) {
         <kbd className="ml-auto hidden rounded border bg-muted px-1.5 py-0.5 font-mono text-[0.65rem] font-medium sm:inline">
           ⌘K
         </kbd>
-      </button>
+      </Button>
       <div className="ml-auto flex items-center gap-1 sm:gap-2">
         <RoleSwitch />
         <Notifications />

@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Studio architecture
+- Shared studio UI lives in `src/components/studio`, mock records and workspace context in `src/lib/studio`; route leaves compose them so future steps reuse the same shell and data contracts.
+- Keep demonstration state in React context/local component state, never perform network mutations; the foundation must work without connected infrastructure.
+- Service launch actions simulate external panel hand-off, never render service administration tools in the studio.
