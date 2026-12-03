@@ -60,14 +60,14 @@ export const services: Service[] = [
   },
   {
     id: "bazaar",
-    name: "Sholok Bazaar",
+    name: "Sholok Shopping",
     tagline: "Marketplace & seller operations",
     description:
       "A curated marketplace connecting local sellers with shoppers, with catalog, orders and seller support.",
     category: "Commerce",
     icon: ShoppingBag,
     tone: "ember",
-    status: "degraded",
+    status: "operational",
     adminUrl: "https://admin.bazaar.sholok.com",
     publicUrl: "https://bazaar.sholok.com",
     access: "administrator",
@@ -259,7 +259,7 @@ export interface ActivityEvent {
 export const activity: ActivityEvent[] = [
   { id: "a1", kind: "content", actor: "Hasina Begum", action: "submitted for review", target: "Dhaka Metro Line 6 extension", serviceId: "news", time: "09:41", day: "Today" },
   { id: "a2", kind: "access", actor: "You", action: "opened the admin panel of", target: "Sholok News", serviceId: "news", time: "09:28", day: "Today" },
-  { id: "a3", kind: "system", actor: "Status monitor", action: "reported slow checkout on", target: "Sholok Bazaar", serviceId: "bazaar", time: "08:55", day: "Today" },
+  { id: "a3", kind: "system", actor: "Status monitor", action: "confirmed healthy checkout on", target: "Sholok Shopping", serviceId: "bazaar", time: "08:55", day: "Today" },
   { id: "a4", kind: "team", actor: "Tanvir Ahmed", action: "was granted Editor access to", target: "Sholok Academy", serviceId: "academy", time: "08:10", day: "Today" },
   { id: "a5", kind: "content", actor: "Farhana Akter", action: "published", target: "Shapla Nights, Episode 12", serviceId: "tv", time: "Yesterday 18:32", day: "Yesterday" },
   { id: "a6", kind: "system", actor: "Platform", action: "scheduled maintenance for", target: "Sholok Jobs", serviceId: "jobs", time: "Yesterday 14:00", day: "Yesterday" },
@@ -332,6 +332,6 @@ export interface Notification {
 
 export const initialNotifications: Notification[] = [
   { id: "x1", title: "3 articles await your review", detail: "Sholok News · Editorial queue", time: "5m", unread: true },
-  { id: "x2", title: "Slow checkout on Sholok Bazaar", detail: "Status monitor · investigating", time: "46m", unread: true },
+  { id: "x2", title: "Sholok Shopping is operational", detail: "Status monitor · resolved", time: "46m", unread: true },
   { id: "x3", title: "Tanvir Ahmed accepted your invite", detail: "Sholok Academy · Editor", time: "1h", unread: false },
 ];
