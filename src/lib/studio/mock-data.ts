@@ -230,13 +230,13 @@ export const contentStatusLabels: Record<ContentStatus, string> = {
 };
 
 export const initialContent: ContentItem[] = [
-  { id: "c-1042", title: "Dhaka Metro Line 6 extension: what changes for commuters", serviceId: "news", type: "Article", status: "review", author: "Nusrat Jahan", updated: "8 min ago", views: null },
-  { id: "c-1041", title: "Monsoon travel checklist for Sylhet tea gardens", serviceId: "travel", type: "Guide", status: "draft", author: "Nusrat Jahan", updated: "34 min ago", views: null },
+  { id: "c-1042", title: "Dhaka Metro Line 6 extension: what changes for commuters", serviceId: "news", type: "Article", status: "review", author: "Hasina Begum", updated: "8 min ago", views: null },
+  { id: "c-1041", title: "Monsoon travel checklist for Sylhet tea gardens", serviceId: "travel", type: "Guide", status: "draft", author: "Hasina Begum", updated: "34 min ago", views: null },
   { id: "c-1039", title: "Intro to Data Analysis with Python — Lesson 4", serviceId: "academy", type: "Lesson", status: "scheduled", author: "Tanvir Ahmed", updated: "2 hr ago", views: null },
   { id: "c-1036", title: "Behind the scenes: Shapla Nights, Episode 12", serviceId: "tv", type: "Video", status: "published", author: "Farhana Akter", updated: "Today, 09:12", views: 48210 },
   { id: "c-1033", title: "Handloom Jamdani collection — seller spotlight", serviceId: "bazaar", type: "Listing", status: "published", author: "Rafiq Hasan", updated: "Yesterday", views: 12904 },
   { id: "c-1031", title: "Recognising early signs of dengue fever", serviceId: "health", type: "Article", status: "review", author: "Dr. Sadia Rahman", updated: "Yesterday", views: null },
-  { id: "c-1028", title: "Budget 2026–27: five numbers that matter", serviceId: "news", type: "Article", status: "published", author: "Nusrat Jahan", updated: "2 days ago", views: 103482 },
+  { id: "c-1028", title: "Budget 2026–27: five numbers that matter", serviceId: "news", type: "Article", status: "published", author: "Hasina Begum", updated: "2 days ago", views: 103482 },
   { id: "c-1025", title: "Interview prep: answering salary questions", serviceId: "jobs", type: "Guide", status: "draft", author: "Imran Chowdhury", updated: "3 days ago", views: null },
   { id: "c-1022", title: "Pohela Boishakh street food trail", serviceId: "tv", type: "Video", status: "scheduled", author: "Farhana Akter", updated: "4 days ago", views: null },
 ];
@@ -257,7 +257,7 @@ export interface ActivityEvent {
 }
 
 export const activity: ActivityEvent[] = [
-  { id: "a1", kind: "content", actor: "Nusrat Jahan", action: "submitted for review", target: "Dhaka Metro Line 6 extension", serviceId: "news", time: "09:41", day: "Today" },
+  { id: "a1", kind: "content", actor: "Hasina Begum", action: "submitted for review", target: "Dhaka Metro Line 6 extension", serviceId: "news", time: "09:41", day: "Today" },
   { id: "a2", kind: "access", actor: "You", action: "opened the admin panel of", target: "Sholok News", serviceId: "news", time: "09:28", day: "Today" },
   { id: "a3", kind: "system", actor: "Status monitor", action: "reported slow checkout on", target: "Sholok Bazaar", serviceId: "bazaar", time: "08:55", day: "Today" },
   { id: "a4", kind: "team", actor: "Tanvir Ahmed", action: "was granted Editor access to", target: "Sholok Academy", serviceId: "academy", time: "08:10", day: "Today" },
@@ -281,7 +281,7 @@ export interface Member {
 }
 
 export const initialMembers: Member[] = [
-  { id: "m1", name: "Nusrat Jahan", email: "nusrat@sholok.com", title: "Head of Digital Services", role: "Service Administrator", services: ["news", "bazaar", "jobs"], online: true },
+  { id: "m1", name: "Hasina Begum", email: "hasina@sholok.com", title: "Head of Digital Services", role: "Service Administrator", services: ["news", "bazaar", "jobs"], online: true },
   { id: "m2", name: "Tanvir Ahmed", email: "tanvir@sholok.com", title: "Learning Producer", role: "Content Creator", services: ["academy"], online: true },
   { id: "m3", name: "Farhana Akter", email: "farhana@sholok.com", title: "Video Lead", role: "Content Creator", services: ["tv", "news"], online: false },
   { id: "m4", name: "Rafiq Hasan", email: "rafiq@sholok.com", title: "Marketplace Operations", role: "Service Administrator", services: ["bazaar"], online: true },

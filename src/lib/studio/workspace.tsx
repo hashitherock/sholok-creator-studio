@@ -26,10 +26,10 @@ interface WorkspaceValue {
 const WorkspaceContext = createContext<WorkspaceValue | null>(null);
 
 const defaultUser: DemoUser = {
-  name: "Nusrat Jahan",
-  firstName: "Nusrat",
-  initials: "NJ",
-  email: "nusrat@sholok.com",
+  name: "Hasina Begum",
+  firstName: "Hasina",
+  initials: "HB",
+  email: "hasina@sholok.com",
   title: "Head of Digital Services",
 };
 
